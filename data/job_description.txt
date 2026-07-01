@@ -1,0 +1,61 @@
+Job Description: Senior AI Engineer — Founding Team
+
+Company: Redrob AI (Series A AI-native talent intelligence platform)
+Location: Pune/Noida, India (Hybrid — flexible cadence) | Open to relocation candidates from Tier-1 Indian cities
+Employment Type: Full-time
+Experience Required: 5–9 years
+
+Role Overview:
+We are building a new AI Engineering org from scratch. This role owns the intelligence layer of Redrob's product — the ranking, retrieval, and matching systems that decide what recruiters see when they search for candidates.
+
+What you'd actually be doing:
+- Own the ranking, retrieval, and matching systems (candidate-JD matching at scale)
+- Ship a v2 ranking system using embeddings, hybrid retrieval, and LLM-based re-ranking
+- Set up evaluation infrastructure: offline benchmarks, online A/B testing, recruiter-feedback loops
+- Drive long-term architecture for candidate-JD matching at scale
+- Mentor engineers; work closely with recruiter-experience PM
+- Work on feature pipelines, model monitoring, and experiment design
+
+Things you absolutely need (must-have):
+- Production experience with embeddings-based retrieval systems (sentence-transformers, BGE, E5, OpenAI embeddings)
+- Production experience with vector databases or hybrid search (Pinecone, Weaviate, Qdrant, Milvus, FAISS, Elasticsearch)
+- Strong Python (code quality matters)
+- Hands-on experience designing evaluation frameworks for ranking systems (NDCG, MRR, MAP, A/B testing)
+- Experience deploying ML models to real users, not just research/prototypes
+- NLP and information retrieval background (understand retrieval before it was fashionable)
+- SQL proficiency
+- Strong communication and writing skills
+
+Nice-to-have:
+- LLM fine-tuning experience (LoRA, QLoRA, PEFT)
+- Learning-to-rank models (XGBoost-based or neural)
+- Prior exposure to HR-tech, recruiting tech, or marketplace products
+- Distributed systems or large-scale inference optimization
+- Open-source contributions in AI/ML space
+- Airflow, Spark, cloud platforms (AWS, GCP, Azure)
+- Model monitoring and experiment design
+
+Seniority: Senior (5–9 years, but judgment matters more than years)
+Domain: AI/ML, Information Retrieval, NLP, Ranking Systems
+Work Mode: Hybrid (Pune/Noida preferred; Hyderabad, Mumbai, Delhi NCR also OK)
+Location preference: India (Tier-1 cities), open to relocation
+
+Soft skills / culture fit:
+- Scrappy product-engineering attitude (shipper > researcher)
+- Writes clearly and communicates well
+- Disagrees openly, decides quickly
+- Ownership mindset — treats this like a founding role
+- Plans to stay 3+ years (not title-chasing)
+
+Implicit requirements:
+- Must have shipped production ML systems at product companies (not just consulting firms)
+- Should have built at least one end-to-end ranking/search/recommendation system
+- Active in the job market (behavioral signals matter)
+- Sub-30-day notice period preferred
+
+Explicit disqualifiers:
+- Pure research background without production deployment
+- AI experience only from LangChain-to-OpenAI projects (< 12 months)
+- Currently in architecture/tech-lead roles not writing code
+- Entire career at pure services firms (TCS, Infosys, Wipro, Accenture, etc.) with no product-company experience
+- Primary expertise in computer vision or speech without NLP/IR exposure

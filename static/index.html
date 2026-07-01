@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recruiter | Smart Ranking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Recruiter</h1>
+            <p class="subtitle">Rank candidates by true fit, not just keywords.</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Left Column: Input Form -->
+            <div class="glass-panel">
+                <form id="rankForm">
+                    <div class="form-group">
+                        <label for="jdText">Job Description</label>
+                        <textarea id="jdText" placeholder="Paste the full job description here..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Upload Candidates</label>
+                        <div class="file-drop-area" id="dropArea">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--text-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <span class="file-msg" id="fileMsg">Choose PDF or JSONL files or drag them here</span>
+                            <input class="file-input" type="file" id="fileInput" multiple accept=".pdf,.json,.jsonl" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn">Rank Candidates</button>
+                </form>
+            </div>
+
+            <!-- Right Column: Results -->
+            <div class="glass-panel" id="resultsContainer">
+                <div class="results-header">
+                    <h2>Ranked Shortlist</h2>
+                    <span id="resultCount" style="color: var(--text-secondary); font-size: 0.9rem;"></span>
+                </div>
+                
+                <div id="loader" class="loader-container">
+                    <div class="loader"></div>
+                    <p style="color: var(--text-secondary);">Analyzing profiles & computing hybrid scores...</p>
+                </div>
+
+                <div id="resultsList">
+                    <!-- Results will be injected here -->
+                    <div style="text-align: center; color: var(--text-secondary); padding: 2rem;">
+                        Upload a JD and candidates to see the ranked shortlist.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

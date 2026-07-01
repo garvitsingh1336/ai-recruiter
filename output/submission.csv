@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0002025,1,0.6841,Senior AI Engineer with 5.9yrs; 8 of 9 core skills matched; response rate 80%; 70mo ML exp; actively available; notice≤30d; GitHub=97/100; edu:tier_1.
+CAND_0081846,2,0.6792,Lead AI Engineer with 6.7yrs; 7 of 9 core skills matched; response rate 73%; 79mo ML exp; actively available; notice≤30d; edu:tier_1.
+CAND_0005538,3,0.6742,Senior AI Engineer with 5.9yrs; 8 of 9 core skills matched; response rate 81%; 69mo ML exp; actively available; edu:tier_2.
+CAND_0061257,4,0.6708,Staff Machine Learning Engineer with 8.0yrs; 7 of 9 core skills matched; response rate 87%; 95mo ML exp; notice≤30d; edu:tier_1.
+CAND_0018499,5,0.6592,Senior Machine Learning Engineer with 7.2yrs; 7 of 9 core skills matched; response rate 61%; 86mo ML exp; actively available; notice≤30d; GitHub=95/100; edu:tier_1.
+CAND_0006567,6,0.6545,Senior AI Engineer with 7.9yrs; 8 of 9 core skills matched; response rate 79%; 94mo ML exp; actively available; edu:tier_1.
+CAND_0088025,7,0.6506,Staff Machine Learning Engineer with 8.6yrs; 8 of 9 core skills matched; response rate 83%; 102mo ML exp; actively available; GitHub=75/100; edu:tier_2.
+CAND_0039754,8,0.6501,Senior Applied Scientist with 16.2yrs; 8 of 9 core skills matched; response rate 81%; 98mo ML exp; actively available; notice≤30d; GitHub=78/100; edu:tier_1.
+CAND_0086022,9,0.6496,Senior Applied Scientist with 5.3yrs; 7 of 9 core skills matched; response rate 55%; 63mo ML exp; notice≤30d; GitHub=75/100; edu:tier_1.
+CAND_0008425,10,0.6478,Senior NLP Engineer with 7.8yrs; 8 of 9 core skills matched; response rate 66%; 92mo ML exp; edu:tier_1.
+CAND_0046064,11,0.647,Senior NLP Engineer with 8.9yrs; 8 of 9 core skills matched; response rate 78%; 106mo ML exp; notice≤30d; GitHub=67/100; edu:tier_1.
+CAND_0077337,12,0.6446,Staff Machine Learning Engineer with 7.0yrs; 8 of 9 core skills matched; response rate 95%; 83mo ML exp; actively available; GitHub=68/100; edu:tier_1.
+CAND_0055905,13,0.637,Senior Machine Learning Engineer with 8.1yrs; 7 of 9 core skills matched; response rate 87%; 96mo ML exp; actively available; notice≤30d; edu:tier_1.
+CAND_0068351,14,0.6366,Lead AI Engineer with 6.4yrs; 8 of 9 core skills matched; response rate 86%; 76mo ML exp; notice≤30d; edu:tier_1.
+CAND_0046525,15,0.6334,Senior Machine Learning Engineer with 6.1yrs; 7 of 9 core skills matched; response rate 88%; 73mo ML exp; actively available; edu:tier_1.
+CAND_0079387,16,0.6261,AI Engineer with 6.9yrs; 8 of 9 core skills matched; response rate 81%; 81mo ML exp; notice≤30d; GitHub=64/100; edu:tier_1.
+CAND_0080766,17,0.6261,Staff Machine Learning Engineer with 8.8yrs; 8 of 9 core skills matched; response rate 66%; 105mo ML exp; notice≤30d; edu:tier_1.
+CAND_0030468,18,0.6238,Senior Applied Scientist with 5.4yrs; 5 of 9 core skills matched; response rate 78%; 64mo ML exp; actively available; edu:tier_1.
+CAND_0071974,19,0.6193,Senior AI Engineer with 7.8yrs; 6 of 9 core skills matched; response rate 76%; 92mo ML exp; GitHub=83/100; edu:tier_1.
+CAND_0011687,20,0.6177,Senior NLP Engineer with 7.8yrs; 6 of 9 core skills matched; response rate 89%; 92mo ML exp; actively available; notice≤30d; GitHub=76/100; edu:tier_1.
+CAND_0093193,21,0.6127,Senior Machine Learning Engineer with 7.9yrs; 6 of 9 core skills matched; response rate 61%; 94mo ML exp; edu:tier_2.
+CAND_0050876,22,0.6027,Applied ML Engineer with 6.0yrs; 8 of 9 core skills matched; response rate 67%; 71mo ML exp; actively available; GitHub=86/100; edu:tier_1.
+CAND_0093912,23,0.6017,Senior Data Scientist with 5.3yrs; 7 of 9 core skills matched; response rate 66%; 62mo ML exp; actively available; notice≤30d; GitHub=82/100; edu:tier_2.
+CAND_0098846,24,0.6013,AI Engineer with 7.6yrs; 6 of 9 core skills matched; response rate 62%; 90mo ML exp; GitHub=86/100; edu:tier_1.
+CAND_0093547,25,0.6012,Senior Machine Learning Engineer with 2.9yrs; 6 of 9 core skills matched; response rate 75%; 74mo ML exp; edu:tier_1.
+CAND_0042506,26,0.6006,Search Engineer with 4.2yrs; 7 of 9 core skills matched; response rate 48%; 50mo ML exp; actively available; notice≤30d; GitHub=64/100; edu:tier_2.
+CAND_0037980,27,0.5986,Senior Applied Scientist with 9.0yrs; 7 of 9 core skills matched; response rate 63%; 107mo ML exp; notice≤30d; edu:tier_1.
+CAND_0027691,28,0.5949,NLP Engineer with 6.5yrs; 7 of 9 core skills matched; response rate 68%; 76mo ML exp; notice≤30d; edu:tier_2.
+CAND_0005260,29,0.5948,Senior NLP Engineer with 5.2yrs; 8 of 9 core skills matched; response rate 86%; 61mo ML exp; edu:tier_1.
+CAND_0074735,30,0.5942,Applied ML Engineer with 5.5yrs; 7 of 9 core skills matched; response rate 77%; 65mo ML exp; GitHub=88/100; edu:tier_1.
+CAND_0049538,31,0.5929,Applied ML Engineer with 5.8yrs; 7 of 9 core skills matched; response rate 72%; 68mo ML exp; notice≤30d; GitHub=91/100; edu:tier_1.
+CAND_0064904,32,0.5925,AI Engineer with 4.9yrs; 8 of 9 core skills matched; response rate 78%; 58mo ML exp; edu:tier_2.
+CAND_0072660,33,0.5923,Machine Learning Engineer with 7.1yrs; 9 of 9 core skills matched; response rate 53%; 84mo ML exp; actively available; notice≤30d; edu:tier_1.
+CAND_0064326,34,0.5909,Search Engineer with 7.6yrs; 7 of 9 core skills matched; response rate 94%; 91mo ML exp; actively available; GitHub=61/100; edu:tier_2.
+CAND_0037944,35,0.5887,Senior Data Scientist with 4.9yrs; 8 of 9 core skills matched; response rate 42%; 58mo ML exp; notice≤30d; GitHub=83/100; edu:tier_1.
+CAND_0052682,36,0.588,NLP Engineer with 6.6yrs; 7 of 9 core skills matched; response rate 88%; 78mo ML exp; notice≤30d; GitHub=72/100; edu:tier_1.
+CAND_0074225,37,0.5876,Machine Learning Engineer with 4.3yrs; 8 of 9 core skills matched; response rate 91%; 51mo ML exp; actively available; notice=120d; edu:tier_2.
+CAND_0030031,38,0.5874,AI Engineer with 5.7yrs; 8 of 9 core skills matched; response rate 94%; 67mo ML exp; notice≤30d; edu:tier_1.
+CAND_0083307,39,0.5872,Search Engineer with 7.8yrs; 8 of 9 core skills matched; response rate 70%; 92mo ML exp; notice=120d; GitHub=69/100; edu:tier_2.
+CAND_0070398,40,0.5853,Machine Learning Engineer with 7.2yrs; 8 of 9 core skills matched; response rate 60%; 85mo ML exp; notice=120d; GitHub=63/100; edu:tier_1.
+CAND_0043860,41,0.5831,Junior ML Engineer with 6.1yrs; 8 of 9 core skills matched; response rate 81%; 48mo ML exp; actively available; notice≤30d; edu:tier_2.
+CAND_0051615,42,0.5815,Search Engineer with 4.6yrs; 7 of 9 core skills matched; response rate 88%; 54mo ML exp; GitHub=95/100; edu:tier_1.
+CAND_0030348,43,0.5814,Machine Learning Engineer with 4.5yrs; 8 of 9 core skills matched; response rate 54%; 53mo ML exp; edu:tier_2.
+CAND_0015582,44,0.5811,ML Engineer with 4.4yrs; 8 of 9 core skills matched; response rate 82%; 52mo ML exp; actively available; notice=120d; edu:tier_1.
+CAND_0062247,45,0.5806,AI Engineer with 7.3yrs; 7 of 9 core skills matched; response rate 78%; 87mo ML exp; notice≤30d; edu:tier_1.
+CAND_0007460,46,0.5776,AI Engineer with 4.7yrs; 7 of 9 core skills matched; response rate 48%; 56mo ML exp; actively available; notice=120d.
+CAND_0010257,47,0.5775,Senior Data Scientist with 6.5yrs; 8 of 9 core skills matched; response rate 72%; 77mo ML exp; actively available; notice=120d; edu:tier_2.
+CAND_0065195,48,0.5763,Search Engineer with 5.1yrs; 7 of 9 core skills matched; response rate 80%; 61mo ML exp; actively available; GitHub=87/100; edu:tier_1.
+CAND_0026942,49,0.5757,Junior ML Engineer with 6.0yrs; 8 of 9 core skills matched; response rate 84%; 54mo ML exp; actively available; notice≤30d; GitHub=67/100; edu:tier_2.
+CAND_0041568,50,0.5754,Search Engineer with 5.2yrs; 7 of 9 core skills matched; response rate 52%; 61mo ML exp; edu:tier_1.
+CAND_0006418,51,0.5752,Machine Learning Engineer with 5.7yrs; 6 of 9 core skills matched; response rate 92%; 67mo ML exp; edu:tier_1.
+CAND_0028793,52,0.5745,Search Engineer with 7.2yrs; 7 of 9 core skills matched; response rate 57%; 85mo ML exp; notice=120d; GitHub=83/100; edu:tier_1.
+CAND_0076904,53,0.5741,Senior Data Scientist with 4.2yrs; 7 of 9 core skills matched; response rate 54%; 49mo ML exp.
+CAND_0055992,54,0.5738,AI Engineer with 16.9yrs; 7 of 9 core skills matched; response rate 72%; 80mo ML exp; GitHub=65/100; edu:tier_1.
+CAND_0068811,55,0.5731,Applied ML Engineer with 8.0yrs; 7 of 9 core skills matched; response rate 42%; 95mo ML exp; actively available; notice≤30d; edu:tier_2.
+CAND_0052328,56,0.5727,Recommendation Systems Engineer with 6.5yrs; 8 of 9 core skills matched; response rate 79%; 77mo ML exp; notice≤30d; GitHub=78/100; edu:tier_1.
+CAND_0099806,57,0.5725,AI Engineer with 4.6yrs; 7 of 9 core skills matched; response rate 76%; 54mo ML exp; actively available; notice≤30d; GitHub=87/100; edu:tier_1.
+CAND_0005649,58,0.572,Senior Data Scientist with 7.4yrs; 6 of 9 core skills matched; response rate 57%; 88mo ML exp; GitHub=81/100; edu:tier_2.
+CAND_0066376,59,0.572,Applied ML Engineer with 5.7yrs; 6 of 9 core skills matched; response rate 51%; 67mo ML exp; actively available; edu:tier_1.
+CAND_0041610,60,0.5715,Recommendation Systems Engineer with 6.7yrs; 7 of 9 core skills matched; response rate 52%; 79mo ML exp; actively available; notice≤30d; edu:tier_2.
+CAND_0092255,61,0.5703,ML Engineer with 5.2yrs; 9 of 9 core skills matched; response rate 38%; 61mo ML exp; GitHub=78/100; edu:tier_1.
+CAND_0037566,62,0.5699,Machine Learning Engineer with 6.9yrs; 6 of 9 core skills matched; response rate 50%; 82mo ML exp; notice≤30d; GitHub=73/100; edu:tier_2.
+CAND_0069905,63,0.569,Applied ML Engineer with 6.6yrs; 7 of 9 core skills matched; response rate 78%; 78mo ML exp; edu:tier_2.
+CAND_0033861,64,0.5681,Senior NLP Engineer with 8.0yrs; 7 of 9 core skills matched; response rate 16%; 95mo ML exp; notice≤30d; edu:tier_1.
+CAND_0024620,65,0.568,AI Engineer with 5.9yrs; 7 of 9 core skills matched; response rate 41%; 70mo ML exp; edu:tier_2.
+CAND_0078002,66,0.568,Machine Learning Engineer with 6.3yrs; 7 of 9 core skills matched; response rate 86%; 74mo ML exp; edu:tier_1.
+CAND_0068932,67,0.5672,ML Engineer with 5.2yrs; 7 of 9 core skills matched; response rate 82%; 61mo ML exp; actively available; notice≤30d; GitHub=70/100.
+CAND_0096142,68,0.5672,Applied ML Engineer with 5.0yrs; 7 of 9 core skills matched; response rate 84%; 60mo ML exp; actively available; notice=120d; GitHub=80/100; edu:tier_1.
+CAND_0049896,69,0.567,Search Engineer with 7.3yrs; 8 of 9 core skills matched; response rate 43%; 87mo ML exp; actively available.
+CAND_0075574,70,0.567,Machine Learning Engineer with 5.7yrs; 7 of 9 core skills matched; response rate 58%; 68mo ML exp; actively available; edu:tier_1.
+CAND_0075439,71,0.5661,Machine Learning Engineer with 4.3yrs; 7 of 9 core skills matched; response rate 56%; 51mo ML exp; notice≤30d; GitHub=66/100; edu:tier_2.
+CAND_0044222,72,0.5658,AI Engineer with 7.7yrs; 7 of 9 core skills matched; response rate 60%; 92mo ML exp; actively available; edu:tier_1.
+CAND_0033445,73,0.5657,ML Engineer with 6.8yrs; 8 of 9 core skills matched; response rate 94%; 54mo ML exp; actively available; notice≤30d; edu:tier_1.
+CAND_0040887,74,0.5655,Machine Learning Engineer with 4.7yrs; 7 of 9 core skills matched; response rate 84%; 55mo ML exp; actively available; notice≤30d; edu:tier_2.
+CAND_0054123,75,0.5655,Applied ML Engineer with 4.7yrs; 8 of 9 core skills matched; response rate 87%; 55mo ML exp; GitHub=72/100; edu:tier_1.
+CAND_0065878,76,0.5651,Senior Data Scientist with 7.8yrs; 7 of 9 core skills matched; response rate 48%; 92mo ML exp; notice≤30d; edu:tier_2.
+CAND_0084819,77,0.5648,Search Engineer with 4.5yrs; 6 of 9 core skills matched; response rate 74%; 53mo ML exp; actively available; notice=120d.
+CAND_0058688,78,0.5642,AI Engineer with 6.7yrs; 7 of 9 core skills matched; response rate 74%; 80mo ML exp; notice≤30d; edu:tier_1.
+CAND_0061655,79,0.5642,Machine Learning Engineer with 4.6yrs; 6 of 9 core skills matched; response rate 88%; 54mo ML exp; notice≤30d; edu:tier_1.
+CAND_0051936,80,0.5635,AI Research Engineer with 3.9yrs; 7 of 9 core skills matched; response rate 81%; 46mo ML exp; actively available; notice≤30d; edu:tier_2.
+CAND_0080534,81,0.5634,ML Engineer with 3.8yrs; 6 of 9 core skills matched; response rate 91%; 37mo ML exp; actively available; notice≤30d; GitHub=81/100; edu:tier_2.
+CAND_0044213,82,0.5627,AI Specialist with 3.7yrs; 8 of 9 core skills matched; response rate 89%; actively available; GitHub=69/100; edu:tier_2.
+CAND_0053591,83,0.5627,AI Engineer with 5.3yrs; 6 of 9 core skills matched; response rate 81%; 63mo ML exp; actively available; GitHub=76/100; edu:tier_2.
+CAND_0007596,84,0.5625,Junior ML Engineer with 4.4yrs; 8 of 9 core skills matched; response rate 86%; 52mo ML exp; actively available; edu:tier_2.
+CAND_0020708,85,0.5623,Search Engineer with 4.2yrs; 7 of 9 core skills matched; response rate 84%; 50mo ML exp; notice≤30d; GitHub=84/100; edu:tier_2.
+CAND_0094685,86,0.5616,AI Research Engineer with 3.5yrs; 8 of 9 core skills matched; response rate 68%; 26mo ML exp; edu:tier_1.
+CAND_0032515,87,0.5614,Machine Learning Engineer with 5.1yrs; 6 of 9 core skills matched; response rate 54%; 60mo ML exp; GitHub=67/100; edu:tier_1.
+CAND_0032527,88,0.5613,Junior ML Engineer with 3.9yrs; 8 of 9 core skills matched; response rate 81%; 46mo ML exp; notice≤30d; GitHub=75/100.
+CAND_0073883,89,0.5609,AI Specialist with 5.3yrs; 8 of 9 core skills matched; response rate 92%; 23mo ML exp; actively available; GitHub=66/100.
+CAND_0007412,90,0.5604,Applied ML Engineer with 7.4yrs; 6 of 9 core skills matched; response rate 76%; 87mo ML exp; notice=120d; edu:tier_1.
+CAND_0030784,91,0.5603,Data Scientist with 4.4yrs; 8 of 9 core skills matched; response rate 90%; 52mo ML exp; actively available; edu:tier_1.
+CAND_0070485,92,0.5603,Search Engineer with 6.4yrs; 7 of 9 core skills matched; response rate 45%; 76mo ML exp; notice=120d; edu:tier_1.
+CAND_0016659,93,0.5601,ML Engineer with 4.4yrs; 7 of 9 core skills matched; response rate 89%; 52mo ML exp; actively available; edu:tier_1.
+CAND_0046132,94,0.56,AI Research Engineer with 4.3yrs; 7 of 9 core skills matched; response rate 94%; 18mo ML exp; actively available; notice≤30d; edu:tier_1.
+CAND_0079284,95,0.56,Machine Learning Engineer with 4.9yrs; 6 of 9 core skills matched; response rate 79%; 58mo ML exp; notice≤30d; edu:tier_1.
+CAND_0094759,96,0.5599,Lead AI Engineer with 8.6yrs; 7 of 9 core skills matched; response rate 11%; 101mo ML exp; notice≤30d; GitHub=76/100; edu:tier_2.
+CAND_0001819,97,0.5598,ML Engineer with 4.4yrs; 8 of 9 core skills matched; response rate 75%; 52mo ML exp; GitHub=72/100; edu:tier_1.
+CAND_0023215,98,0.5597,Junior ML Engineer with 4.4yrs; 8 of 9 core skills matched; response rate 43%; 28mo ML exp; actively available; GitHub=84/100; edu:tier_1.
+CAND_0010149,99,0.5596,ML Engineer with 6.9yrs; 8 of 9 core skills matched; response rate 82%; 69mo ML exp; actively available; edu:tier_1.
+CAND_0043637,100,0.5587,Junior ML Engineer with 5.5yrs; 7 of 9 core skills matched; response rate 92%; 55mo ML exp; actively available; edu:tier_2.

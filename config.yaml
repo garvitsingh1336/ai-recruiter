@@ -1,0 +1,76 @@
+# AI Recruiter — Redrob Challenge
+# Scoring and pipeline weights configuration
+
+# ─── Pipeline weights ──────────────────────────────────────────────────────────
+# Must sum to 1.0
+weights:
+  semantic: 0.30       # TF-IDF cosine similarity on text blobs
+  structured: 0.45     # Rule-based scoring on structured fields
+  behavioral: 0.25     # Redrob platform engagement signals
+
+# ─── Structured scoring sub-weights (must sum to 1.0) ─────────────────────────
+structured_weights:
+  must_have_skills: 0.35   # Coverage of JD must-have skills
+  nice_to_have_skills: 0.10
+  experience_years: 0.20   # Years of experience alignment
+  title_alignment: 0.15    # Current/past title relevance
+  industry_domain: 0.10    # Industry domain match
+  education: 0.10          # Education relevance
+
+# ─── Behavioral signal sub-weights (must sum to 1.0) ──────────────────────────
+behavioral_weights:
+  open_to_work: 0.15            # open_to_work_flag
+  response_rate: 0.20           # recruiter_response_rate
+  activity_recency: 0.15        # days since last_active_date
+  profile_completeness: 0.10    # profile_completeness_score
+  interview_completion: 0.15    # interview_completion_rate
+  notice_period: 0.10           # notice_period_days (lower = better)
+  github_activity: 0.10         # github_activity_score (0-100, -1 = no GitHub)
+  verification: 0.05            # verified_email + verified_phone
+
+# ─── Experience alignment config ──────────────────────────────────────────────
+experience:
+  target_min_years: 5
+  target_max_years: 9
+  ideal_years: 6        # sweet spot
+
+# ─── Notice period scoring ─────────────────────────────────────────────────────
+notice_period:
+  ideal_max_days: 30    # sub-30 is preferred
+  acceptable_max_days: 90
+
+# ─── Activity recency scoring ─────────────────────────────────────────────────
+activity:
+  active_within_days: 30      # full score
+  stale_after_days: 180       # zero score after this many days
+
+# ─── Skill matching config ────────────────────────────────────────────────────
+skill_matching:
+  # Proficiency multipliers applied to skill match scores
+  proficiency_weights:
+    expert: 1.0
+    advanced: 0.85
+    intermediate: 0.65
+    beginner: 0.40
+  # Minimum endorsements to consider a skill "validated"
+  min_endorsements_for_trust: 5
+  # Duration bonus threshold (months)
+  duration_bonus_threshold_months: 12
+
+# ─── Output config ────────────────────────────────────────────────────────────
+output:
+  # Official submission format (4 columns as per validate_submission.py)
+  submission_columns:
+    - candidate_id
+    - rank
+    - score
+    - reasoning
+  # Score decimal places
+  score_decimals: 4
+  # Max candidates to rank (challenge requires exactly 100)
+  max_candidates: 100
+
+# ─── Logging ──────────────────────────────────────────────────────────────────
+logging:
+  level: INFO
+  show_score_breakdown: true
